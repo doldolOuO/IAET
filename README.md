@@ -1,6 +1,6 @@
 <div align="center">
 
-# [Multi-Modal Point Cloud Completion with Interleaved <br> Attention Enhanced Transformer](https://doi.org/10.24963/ijcai.2025/108)
+# [Multi-Modal Point Cloud Completion with Interleaved Attention Enhanced Transformer](https://doi.org/10.24963/ijcai.2025/108)
 
 <a href="https://pytorch.org/get-started/locally/"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white"></a>
 [![Conference](http://img.shields.io/badge/IJCAI-2025-4b44ce.svg)](https://2025.ijcai.org/)
